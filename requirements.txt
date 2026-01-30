@@ -1,0 +1,5 @@
+# Web Relay & API
+Flask==3.0.0
+requests==2.31.0
+# AI Tools (Optional if using local Ollama app)
+# ollama==0.1.6
